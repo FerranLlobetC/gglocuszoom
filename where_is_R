@@ -1,0 +1,8 @@
+ERRE=$(command -v Rscript)
+
+SHE="#!"
+ERRE="$SHE$ERRE"
+
+echo "R is in $ERRE"
+
+sed -i "1s|^.*$|${ERRE}|" "./genomic_landscape"
